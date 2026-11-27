@@ -1,0 +1,13 @@
+commit,test,passed
+abc1,test_login,true
+abc1,test_login,false
+abc1,test_login,true
+abc1,test_signup,true
+abc1,test_signup,true
+abc1,test_cart,true
+def2,test_cart,false
+def2,test_cart,false
+def2,test_checkout,true
+def2,test_checkout,false
+def2,test_checkout,false
+def2,test_login,true

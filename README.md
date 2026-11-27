@@ -12,7 +12,7 @@ This is a learning archive, so most programs are short exercises. Variable names
 | [`cpp/`](cpp) | My C++ solutions from the **algoleague Algorithm Competition Winter Camp 2025** (BFS on grids, dynamic programming, greedy, shortest paths, counting modulo 1e9+7), plus a hash table and a small CLI program. |
 | [`java/`](java) | Java lesson exercises (methods, arrays, matrices, random number games) and exam practice. |
 | [`scala/`](scala) | Functional programming labs from FIT ČVUT (FizzBuzz; functional and object-oriented set implementations with tests). |
-| [`python/`](python) | Python basics, CS50 exercises, and webcam hand-tracking experiments with OpenCV and MediaPipe (hand landmarks, finger counter, gesture detector). |
+| [`python/`](python) | Python basics, CS50 exercises, webcam hand-tracking experiments with OpenCV and MediaPipe (hand landmarks, finger counter, gesture detector), and a [flaky test finder](python/flaky-test-finder) for CI results, with pytest tests. |
 
 ### C topics
 
